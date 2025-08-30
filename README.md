@@ -1,12 +1,49 @@
-# React + Vite
+📝 Personal Blog Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple static blog website built with React. This project is my starting step into React development, where I experimented with components, props, and styling to create a basic blog layout.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📰 Static blog posts (hardcoded data for now)
 
-## Expanding the ESLint configuration
+🎨 Clean and minimal UI with CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📱 Responsive design for desktop & mobile
+
+🔗 Easy to extend and customize
+
+🛠️ Tech Stack
+
+React.js ⚛️
+
+CSS / Tailwind (if used) 🎨
+
+JavaScript (ES6+)
+
+📂 Project Setup
+
+Clone the repository:
+
+git clone https://github.com/Shalvi2004/blog-website.git
+
+
+Navigate to project folder:
+
+cd blog-website
+
+
+Install dependencies:
+
+npm install
+
+
+Run development server:
+
+npm start
+
+
+Build for production:
+
+npm run build
+
+ant me to also add a section about deployment (Netlify/Vercel/GitHub Pages) so others can easily host it?
